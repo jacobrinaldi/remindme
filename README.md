@@ -46,6 +46,7 @@ remindme call mom 120
 - Only one reminder at a time (running a second one overwrites the .txt file)
 - The process stays alive in the foreground for the full duration — close the terminal and the notification won't fire
 - Time is in minutes only (no hours/seconds)
+- All of these limits are since im to lazy to make a real tool out of this i just made this for fun
 
 ## License
 
